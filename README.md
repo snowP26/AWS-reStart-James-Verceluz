@@ -18,11 +18,12 @@ Heads-up: macOS ships the BSD versions of core commands (`ls`, `sed`, `find`, ..
 
 | Folder | What I practiced |
 |--------|------------------|
-| [`AWS-fundamentals/s3/`](AWS-fundamentals/s3/) | Amazon S3 objects and versioning |
-| [`linux/bash-shell/`](linux/bash-shell/) | Bash scripting basics |
-| [`linux/bash-shell/lab-254/`](linux/bash-shell/lab-254/) | Lab 254 challenge: creating files in batches with a loop |
-| [`linux/vim-practice/`](linux/vim-practice/) | Editing files in vim |
-| [`linux/vim-cheatsheet.jpg`](linux/vim-cheatsheet.jpg) | Vim command cheatsheet I keep handy |
+| [`week-01-aws-fundamentals/s3/`](week-01-aws-fundamentals/s3/) | Amazon S3 objects and versioning |
+| [`week-02-linux/`](week-02-linux/) | Week 2 overview: daily notes, self-quiz, and reflection |
+| [`week-02-linux/bash-shell/`](week-02-linux/bash-shell/) | Bash scripting basics |
+| [`week-02-linux/bash-shell/lab-254/`](week-02-linux/bash-shell/lab-254/) | Lab 254 challenge: creating files in batches with a loop |
+| [`week-02-linux/vim-practice/`](week-02-linux/vim-practice/) | Editing files in vim |
+| [`week-02-linux/vim-cheatsheet.jpg`](week-02-linux/vim-cheatsheet.jpg) | Vim command cheatsheet I keep handy |
 
 Each folder has its own short README.
 

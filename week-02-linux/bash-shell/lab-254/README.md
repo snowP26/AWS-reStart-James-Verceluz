@@ -4,10 +4,10 @@
 
 ## Run it
 
-Run it from this folder, because the script uses the relative path `files/`:
+Run it from this folder, because the script uses the relative path `files/`. From the repo root:
 
 ```bash
-cd linux/bash-shell/lab-254
+cd week-02-linux/bash-shell/lab-254
 ```
 
 Ensure that the bash script has the proper execute permission to run the script. use the command:
