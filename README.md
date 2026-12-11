@@ -24,6 +24,7 @@ Heads-up: macOS ships the BSD versions of core commands (`ls`, `sed`, `find`, ..
 | [`week-02-linux/bash-shell/lab-254/`](week-02-linux/bash-shell/lab-254/) | Lab 254 challenge: creating files in batches with a loop |
 | [`week-02-linux/vim-practice/`](week-02-linux/vim-practice/) | Editing files in vim |
 | [`week-02-linux/vim-cheatsheet.jpg`](week-02-linux/vim-cheatsheet.jpg) | Vim command cheatsheet I keep handy |
+| [`week-03-networking/`](week-03-networking/) | Week 3 overview: networking concepts, IP addressing, OSI, and subnets |
 
 Each folder has its own short README.
 
